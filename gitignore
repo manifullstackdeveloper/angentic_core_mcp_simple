@@ -1,0 +1,8 @@
+    # In the root of your submodule's directory
+    # .gitignore
+    __pycache__/
+    *.pyc
+    .venv/
+    venv/
+    build/
+    dist/
